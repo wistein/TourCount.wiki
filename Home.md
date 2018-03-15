@@ -19,6 +19,7 @@ expected butterfly species.
 - Results may also be exported in SQLite- or CSV-format and transferred to a PC for your own 
 processing, e.g. by importing a csv-file into a spreadsheet like MS Excel.
 - The integrated help contains a detailed userguide.
+- The app has no tracking or advertising functions, demands only for access permits which are needed for the app's serviceability.
 
 ### Documentation
 Documentation is provided under  
@@ -26,6 +27,8 @@ https://github.com/wistein/TourCount/tree/master/docs.
 
 Please read the userguide (provided in German and English) or consult its contents in the app's help 
 before using the app.  
-There are further documents e.g. for setting up and using the app as well as sample basic databases 
-(tourcount0.db and respective English version) provided. 
+There are further documents provided, e.g. for setting up and using the app as well as sample basic databases 
+(tourcount0.db and respective English version). 
 
+### License
+The app is licensed under the Apache License, Version 2.0. 
