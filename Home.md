@@ -1,9 +1,32 @@
 # Welcome to the TourCount wiki!
 
-TourCount is an Android App that supports you when recording butterflies. It allows a species-specific counting when walking in nature. It can substitute your field book and pencil, and with a modern smartphone you carry a camera for document pictures of interesting species anyway.
+TourCount is an Android app that supports species-specific and individually localized counting of butterflies in nature.
 
-The integrated database is related to tours/walks and can be individually created and adapted regarding expected butterfly species. The recorded data (meta data, counts and remarks) may either be read on the smartphone for transfer into the butterfly registration system (e.g. on www.science4you.org) or transferred to a PC for your own processing.
+### Features
 
-The app is open source, has no tracking or advertising functions, demands only for permits which are needed for recording the data. 
+- Recording is organized according to a tour in nature with its expected butterfly species. 
+That means, you will use a new database instance per tour by importing a prepared basic Database.
+- Databases can be individually created and adapted within the app regarding meta data and 
+expected butterfly species.
+- There are prepared database files provided for most of the european species in /docs.
+- Editor to set up or adapt the list of species
+- Editor for the meta data to prepare a tour
+- Editor for individual species data of a counted individual (e.g. sexus, stadium, state or remark)
+- Automatic insertion of date, time, coordinates and height
+- Automatic insertion of location data by reverse OSM-geocoding when GPS and internet are accessible
+- Results are prepared for easy readout to transfer them to science4you entry masks
+- Results are shown with meta data, totals, species results and individual data.
+- Results may also be exported in SQLite- or CSV-format and transferred to a PC for your own 
+processing, e.g. by importing a csv-file into a spreadsheet like MS Excel.
+- The integrated help contains a detailed userguide.
 
-It needs access rights to storage media and uses GPS to register positions of butterflies while counting.
+### General
+#### Documentation
+Documentation is provided under  
+https://github.com/wistein/TourCount/tree/master/docs.
+
+Please read the userguide (provided in German and English) or consult its contents in the app's help 
+before using the app.  
+There are further documents e.g. for setting up and using the app as well as sample basic databases 
+(tourcount0.db and respective English version) provided. 
+
