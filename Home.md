@@ -20,8 +20,7 @@ expected butterfly species.
 processing, e.g. by importing a csv-file into a spreadsheet like MS Excel.
 - The integrated help contains a detailed userguide.
 
-### General
-#### Documentation
+### Documentation
 Documentation is provided under  
 https://github.com/wistein/TourCount/tree/master/docs.
 
